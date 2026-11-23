@@ -1,0 +1,11 @@
+{
+  "name": "olist-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "record": "node record_demo.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

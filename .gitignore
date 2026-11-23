@@ -1,0 +1,31 @@
+# macOS & Editors
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+backend/.packages/
+.venv/
+venv/
+
+# Node / Frontend / Demo
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log
+npm-debug.log*
+*.local
+demo/.raw_video/
+
+# Datasets & Built SQLite Database (large / generated files; see README.md)
+data/raw/*
+!data/raw/.gitkeep
+db/olist.db
+db/olist.db-shm
+db/olist.db-wal
